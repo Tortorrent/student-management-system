@@ -59,7 +59,8 @@ student-management-system/
 │   └── workflow-evolution.md      # Baseline v1 vs upgraded v2 flowcharts
 ├── src/com/sms/                   # Application source files
 ├── tests/com/sms/                 # Zero-dependency unit and CLI test suites
-├── Makefile                       # build, test, run, run-memory, clean targets
+├── Makefile                       # Linux/macOS build, test, run, clean targets
+├── run.bat                        # Windows batch launcher (run, test, build, clean)
 ├── LICENSE
 └── README.md
 ```
@@ -79,6 +80,19 @@ make run
 
 # Launch without writing to disk
 make run-memory
+```
+
+### Using run.bat (Windows)
+
+```bat
+REM Compile with strict -Xlint:all -Werror and run all 21 tests
+run.bat test
+
+REM Compile and launch the interactive CLI (default when run with no arguments)
+run.bat
+
+REM Launch without writing to disk
+run.bat memory
 ```
 
 ### Using javac and java directly (Linux / macOS / Windows)
