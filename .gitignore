@@ -1,0 +1,22 @@
+# Build outputs
+out/
+build/
+target/
+*.class
+*.jar
+
+# Runtime data generated during local runs (keep data/sample-students.csv tracked)
+data/students.csv
+data/*.tmp
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
