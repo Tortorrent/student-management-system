@@ -47,6 +47,12 @@ flowchart LR
 
 For full class details, validation constraints, attendance percentage math, and the CSV schema, see [docs/architecture.md](docs/architecture.md).
 
+## Screenshots
+
+| Roster Table & Class Analytics (`run.bat memory`) | Student Profile & Automated Tests (`run.bat test`) |
+| --- | --- |
+| ![Roster table and class summary analytics in the Student Management System console](docs/screenshots/cli-roster-analytics.png) | ![Student profile view and 21 passing automated tests in the Student Management System console](docs/screenshots/cli-profile-tests.png) |
+
 ## Repository structure
 
 ```text
